@@ -1,0 +1,12 @@
+[Unit]
+Description=Sync Antigravity (agy) token usage and render pixel-art Milestokens cards
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+Environment=MILESTOKENS_REPO_DIR=/path/to/your-profile-repo
+Environment=MILESTOKENS_CURR_DEVICE=my-device
+Environment=SPRITE_DIR=/path/to/agy-milestokens/sprite
+ExecStart=/usr/bin/python3 /path/to/agy-milestokens/sync_agy_tokens.py
+WorkingDirectory=/path/to/agy-milestokens

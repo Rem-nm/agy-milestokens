@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" shape-rendering="crispEdges">
+<style>
+
+  :root {
+    --bg: #fcf9f0; --frame: #d8cba9; --ink: #2e2618; --muted: #7d7058;
+    --shadow: #ece3cc; --bar: #d4880f; --bar-hi: #ffc23a; --track: #efe4c8;
+    --rule: #e6dcc3; --tile: #f6f0e0; --grid: #efe9da; --axis: #cdbf9e;
+    --gemini: #6a4ce2; --claude: #c8581f; --other: #0f8a73;
+    --cat-outline: #2e2618; --cat-fur: #fffdf7; --cat-shadow: #e4d9be;
+    --cat-pink: #f48fb1; --cat-gem: #6a4ce2; --cat-hi: #e0d4ff;
+    --cat-collar: #d4880f; --cat-bell: #ffc23a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #2a1c12; --frame: #5c4027; --ink: #fbe8c2; --muted: #b39169;
+      --shadow: #4b3320; --bar: #ffc933; --bar-hi: #fff0a0; --track: #47311f;
+      --rule: #4a3322; --tile: #362417; --grid: #3b291b; --axis: #6a4a2e;
+      --gemini: #9887ef; --claude: #e76624; --other: #00a888;
+      --cat-outline: #140d08; --cat-fur: #fbf3e4; --cat-shadow: #d7c3a1;
+      --cat-pink: #f48fb1; --cat-gem: #9887ef; --cat-hi: #ffffff;
+      --cat-collar: #e09619; --cat-bell: #fff0a0;
+    }
+  }
+  .tk-bg { fill: var(--bg); }
+  .tk-frame { fill: var(--frame); }
+  .tk-ink { fill: var(--ink); }
+  .tk-muted { fill: var(--muted); }
+  .tk-shadow { fill: var(--shadow); }
+  .tk-bar { fill: var(--bar); }
+  .tk-bar-hi { fill: var(--bar-hi); }
+  .tk-track { fill: var(--track); }
+  .tk-rule { fill: var(--rule); }
+  .tk-tile { fill: var(--tile); }
+  .tk-grid { fill: var(--grid); }
+  .tk-axis { fill: var(--axis); }
+  .tk-gemini { fill: var(--gemini); }
+  .tk-claude { fill: var(--claude); }
+  .tk-other { fill: var(--other); }
+  .cat-outline { fill: var(--cat-outline); }
+  .cat-fur { fill: var(--cat-fur); }
+  .cat-shadow { fill: var(--cat-shadow); }
+  .cat-pink { fill: var(--cat-pink); }
+  .cat-gem { fill: var(--cat-gem); }
+  .cat-hi { fill: var(--cat-hi); }
+  .cat-collar { fill: var(--cat-collar); }
+  .cat-bell { fill: var(--cat-bell); }
+  text { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+</style>
+<rect x="0" y="0" width="880" height="440" class="tk-bg"/>
+<rect x="8" y="0" width="864" height="4" class="tk-frame"/>
+<rect x="8" y="436" width="864" height="4" class="tk-frame"/>
+<rect x="0" y="8" width="4" height="424" class="tk-frame"/>
+<rect x="876" y="8" width="4" height="424" class="tk-frame"/>
+<rect x="4" y="4" width="4" height="4" class="tk-frame"/>
+<rect x="872" y="4" width="4" height="4" class="tk-frame"/>
+<rect x="4" y="432" width="4" height="4" class="tk-frame"/>
+<rect x="872" y="432" width="4" height="4" class="tk-frame"/>
+
+<text x="36" y="48" font-size="16" font-weight="800" letter-spacing="2" class="tk-ink">DAILY TOKENS · LAST 60 UTC DAYS</text>
+<text x="844" y="48" text-anchor="end" font-size="13" font-weight="700" class="tk-muted">PEAK 123.2M · AVG 37.6M/DAY · 19 ACTIVE</text>
+<rect x="36" y="64" width="808" height="3" class="tk-rule"/>
+
+<rect x="64" y="112" width="780" height="2" class="tk-grid"/><text x="54" y="116" text-anchor="end" font-size="11" class="tk-muted">123.2M</text><rect x="64" y="175" width="780" height="2" class="tk-grid"/><text x="54" y="179" text-anchor="end" font-size="11" class="tk-muted">92.4M</text><rect x="64" y="238" width="780" height="2" class="tk-grid"/><text x="54" y="242" text-anchor="end" font-size="11" class="tk-muted">61.6M</text><rect x="64" y="301" width="780" height="2" class="tk-grid"/><text x="54" y="305" text-anchor="end" font-size="11" class="tk-muted">30.8M</text><rect x="64" y="364" width="780" height="2" class="tk-grid"/><text x="54" y="368" text-anchor="end" font-size="11" class="tk-muted">0</text>
+<rect x="66" y="360" width="9" height="4" class="tk-track"/><rect x="79" y="360" width="9" height="4" class="tk-track"/><rect x="92" y="360" width="9" height="4" class="tk-track"/><rect x="105" y="360" width="9" height="4" class="tk-track"/><rect x="118" y="360" width="9" height="4" class="tk-track"/><rect x="131" y="360" width="9" height="4" class="tk-track"/><rect x="144" y="360" width="9" height="4" class="tk-track"/><rect x="157" y="360" width="9" height="4" class="tk-track"/><rect x="170" y="360" width="9" height="4" class="tk-track"/><rect x="183" y="360" width="9" height="4" class="tk-track"/><rect x="196" y="360" width="9" height="4" class="tk-track"/><rect x="209" y="360" width="9" height="4" class="tk-track"/><rect x="222" y="360" width="9" height="4" class="tk-track"/><rect x="235" y="360" width="9" height="4" class="tk-track"/><rect x="248" y="360" width="9" height="4" class="tk-track"/><rect x="261" y="360" width="9" height="4" class="tk-track"/><rect x="274" y="360" width="9" height="4" class="tk-track"/><rect x="287" y="360" width="9" height="4" class="tk-track"/><rect x="300" y="360" width="9" height="4" class="tk-track"/><rect x="313" y="360" width="9" height="4" class="tk-track"/><rect x="326" y="360" width="9" height="4" class="tk-track"/><rect x="339" y="360" width="9" height="4" class="tk-track"/><rect x="352" y="360" width="9" height="4" class="tk-track"/><rect x="365" y="360" width="9" height="4" class="tk-track"/><rect x="378" y="360" width="9" height="4" class="tk-track"/><rect x="391" y="360" width="9" height="4" class="tk-track"/><rect x="404" y="360" width="9" height="4" class="tk-track"/><rect x="417" y="360" width="9" height="4" class="tk-track"/><rect x="430" y="360" width="9" height="4" class="tk-track"/><rect x="443" y="360" width="9" height="4" class="tk-track"/><rect x="456" y="360" width="9" height="4" class="tk-track"/><rect x="469" y="360" width="9" height="4" class="tk-track"/><rect x="482" y="360" width="9" height="4" class="tk-track"/><rect x="495" y="360" width="9" height="4" class="tk-track"/><rect x="508" y="360" width="9" height="4" class="tk-track"/><rect x="521" y="360" width="9" height="4" class="tk-track"/><rect x="534" y="360" width="9" height="4" class="tk-track"/><rect x="547" y="360" width="9" height="4" class="tk-track"/><rect x="560" y="360" width="9" height="4" class="tk-track"/><rect x="573" y="360" width="9" height="4" class="tk-track"/><rect x="586" y="360" width="9" height="4" class="tk-track"/><rect x="599" y="288" width="9" height="76" class="tk-gemini"/><rect x="612" y="246" width="9" height="118" class="tk-gemini"/><rect x="612" y="244" width="9" height="2" class="tk-claude"/><rect x="625" y="340" width="9" height="24" class="tk-gemini"/><rect x="638" y="360" width="9" height="4" class="tk-gemini"/><rect x="651" y="356" width="9" height="8" class="tk-gemini"/><rect x="664" y="324" width="9" height="40" class="tk-gemini"/><rect x="677" y="233" width="9" height="131" class="tk-gemini"/><rect x="677" y="232" width="9" height="1" class="tk-claude"/><rect x="690" y="317" width="9" height="47" class="tk-gemini"/><rect x="690" y="316" width="9" height="1" class="tk-claude"/><rect x="703" y="344" width="9" height="20" class="tk-gemini"/><rect x="716" y="304" width="9" height="60" class="tk-gemini"/><rect x="729" y="352" width="9" height="12" class="tk-gemini"/><rect x="742" y="244" width="9" height="120" class="tk-gemini"/><rect x="755" y="268" width="9" height="96" class="tk-gemini"/><rect x="768" y="132" width="9" height="232" class="tk-gemini"/><rect x="781" y="356" width="9" height="8" class="tk-gemini"/><rect x="794" y="224" width="9" height="140" class="tk-gemini"/><rect x="807" y="112" width="9" height="252" class="tk-gemini"/><rect x="820" y="336" width="9" height="28" class="tk-gemini"/><rect x="833" y="352" width="9" height="12" class="tk-gemini"/>
+<rect x="64" y="364" width="780" height="3" class="tk-axis"/>
+<text x="70" y="386" text-anchor="start" font-size="11" class="tk-muted">10-09</text><text x="265" y="386" text-anchor="middle" font-size="11" class="tk-muted">10-24</text><text x="460" y="386" text-anchor="middle" font-size="11" class="tk-muted">11-08</text><text x="655" y="386" text-anchor="middle" font-size="11" class="tk-muted">11-23</text><text x="837" y="386" text-anchor="end" font-size="11" class="tk-muted">12-07</text>
+
+<rect x="36" y="404" width="12" height="12" class="tk-gemini"/>
+<text x="54" y="414" font-size="12" font-weight="600" class="tk-muted">Gemini</text>
+<rect x="134" y="404" width="12" height="12" class="tk-claude"/>
+<text x="152" y="414" font-size="12" font-weight="600" class="tk-muted">Claude</text>
+<text x="844" y="414" text-anchor="end" font-size="12" class="tk-muted">Powered by Antigravity (agy) · UTC+0</text>
+</svg>
